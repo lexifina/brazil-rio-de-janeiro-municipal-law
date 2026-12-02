@@ -1,0 +1,21 @@
+{
+ "corpus": "br/rio-de-janeiro/municipal/acts",
+ "path": "brazil/rio-de-janeiro/municipal/acts",
+ "acts": 40,
+ "future_branch": "futuro",
+ "publisher": "Câmaras Municipais de Rio de Janeiro (SAPL)",
+ "name": "Rio de Janeiro: municipal chambers",
+ "code": "BR-RJ-MUNICIPAL",
+ "language": "pt",
+ "coverage": "40 acts, 40 dated versions from 2026-05-11 to 2026-10-14; each act as enacted, later changes not applied",
+ "history": "as-enacted",
+ "history_from": "2026-05-11",
+ "record_to": "2026-11-06",
+ "checked_on": "2026-11-06",
+ "record_note": "Publisher: Câmaras Municipais de Rio de Janeiro (SAPL).",
+ "in_force_trailer": "In-force",
+ "citation": {
+  "file": "([^/]+)/art-0*([0-9]+)\\.md",
+  "cites": "[Aa]rt(igo|\\.)? ?{n}([^0-9]|$)"
+ }
+}
